@@ -17,7 +17,7 @@ $("phone").onclick=async()=>{try{stopSource();$("pair").classList.remove("hide")
   const vp8=((RTCRtpReceiver.getCapabilities&&RTCRtpReceiver.getCapabilities("video"))||{codecs:[]}).codecs.filter(c=>/vp8/i.test(c.mimeType));if(vp8.length&&tr.setCodecPreferences)tr.setCodecPreferences(vp8);
   me.ontrack=e=>{stream=new MediaStream([e.track]);start(stream)};
   me.onconnectionstatechange=()=>{const s=me.connectionState;if(s==="connected"){$("pair").classList.add("hide");stopScan();say("Handy verbunden.")}if(s==="failed")say("Keine Verbindung. Sind beide im selben Hotspot? Dann nochmals „Handy per Hotspot“.");if(s==="disconnected")say("Verbindung unterbrochen …")};
-  await me.setLocalDescription(await me.createOffer());await gathered(me);
+  await me.setLocalDescription(await me.createOffer());await gathered(me);diag(me,$("diag"));
   showQR($("qr"),new URL("kamera.html",location.href).href+"#"+b64(pack(me.localDescription.sdp)));
   $("ptxt").textContent="1. Diesen Code mit der Kamera-App des Handys scannen. 2. Auf dem Handy „Kamera freigeben“. 3. Hier „Antwort-Code scannen“ und das Handy vor die Laptop-Kamera halten.";
 }catch(e){say(e.message)}};

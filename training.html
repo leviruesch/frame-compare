@@ -5,6 +5,7 @@
 <div class="row"><select id="cam"></select><button id="usb" class="pri">Kamera starten</button><button id="phone">📱 Handy per Hotspot</button><span class="mu">Verzögerung (s)</span><input type="number" id="delay" value="30" min="0" max="80"></div>
 <div id="msg" class="mu">USB-Webcam (z. B. Pixel) oben auswählen, oder das Handy über den Hotspot verbinden.</div>
 <div id="pair" class="blk hide"><div id="ptxt"></div><div id="qr" class="qr"></div><button id="scanbtn" class="pri">Antwort-Code scannen</button><video id="scan" muted playsinline class="hide" style="width:100%;border-radius:12px;transform:scaleX(-1)"></video></div>
+<div id="diag" class="mu" style="white-space:pre-wrap"></div>
 <div class="view" id="view"><canvas id="out" width="1280" height="720"></canvas><span class="lab" id="stat">Keine Kamera</span><div class="pip"><video id="live" muted playsinline autoplay></video></div></div>
 <div class="row"><span class="mu">Clip: letzte</span><input type="number" id="len" value="20" min="2" max="90"><span class="mu">Sekunden</span><button id="clip" class="pri" disabled>✂ Clip (Enter)</button></div>
 <div id="edit" class="blk hide"><div class="view"><video id="prev" muted playsinline controls></video></div>
