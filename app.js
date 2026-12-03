@@ -169,5 +169,6 @@ $("ptool").addEventListener("pointerdown",e=>{const b=e.target.closest("[data-n]
 ["pointerup","pointercancel"].forEach(t=>addEventListener(t,()=>clearInterval(nt)));
 function setLite(f){lite=f;try{localStorage.setItem("fc_lite",f?"1":"0")}catch(e){}document.documentElement.classList.toggle("lite",f);$("mlite").textContent="Sparmodus: "+(f?"an":"aus");P.forEach(p=>{V(p.i).preload=f?"metadata":"auto";fit(p.i)})}
 $("mlite").onclick=()=>setLite(!lite);
-setMode("d");setFull(full);setLite(lite);gload();info();
+setMode("d");setFull(full);setLite(lite);info();
+gload().then(()=>{const id=new URLSearchParams(location.search).get("load");if(id&&G.vids.some(v=>v.id===id))pick(0,id)});
 if("serviceWorker" in navigator&&location.protocol.startsWith("http"))addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));

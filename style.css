@@ -53,3 +53,19 @@ input[type=number]{width:60px}
 .card{content-visibility:auto;contain-intrinsic-size:150px 130px}
 .lite *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;transition:none!important;animation:none!important}
 .lite #dock,.lite .chip,.lite button{background:var(--bg)}
+
+/* Hub, Training, Kamera */
+body.page{overflow:auto}
+.wrap{max-width:900px;margin:0 auto;padding:12px;display:flex;flex-direction:column;gap:12px}
+a.logo{flex:none}a{color:inherit}
+.tile{display:block;text-decoration:none;background:var(--sf);border:1px solid var(--bd);border-radius:20px;padding:28px 20px}
+.tile b{display:block;font-size:22px;margin-bottom:6px}
+.view{position:relative;background:#000;border-radius:18px;overflow:hidden;aspect-ratio:16/9;max-height:62vh}
+.view canvas,.view video{width:100%;height:100%;object-fit:contain;display:block}
+.view .lab{font-size:14px}
+.pip{position:absolute;right:10px;bottom:10px;width:22%;border-radius:10px;overflow:hidden;border:1px solid #fff8}
+.pip video{width:100%;display:block}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.qr{background:#fff;padding:14px;border-radius:14px;width:min(440px,100%);align-self:center}.qr svg{width:100%;height:auto;display:block}
+.hide{display:none!important}
+button:disabled{opacity:.4}
